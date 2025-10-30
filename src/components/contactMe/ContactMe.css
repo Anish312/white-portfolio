@@ -1,0 +1,77 @@
+
+.contact-section {
+  text-align: center;
+  padding: 80px 20px;
+  color: #111;
+}
+
+.main-title {
+  font-family: "Anton", sans-serif;
+  font-size: 80px;
+  letter-spacing: -2px;
+  line-height: 1.1;
+  margin-bottom: 80px;
+}
+
+.main-title-animation {
+    height: max-content;
+    overflow: hidden;
+    letter-spacing: -6px;
+
+}
+.main-title-animation-second {
+    height: max-content;
+    letter-spacing: -6px;
+    overflow: hidden;
+}
+
+.sub-line-first {
+  display: block;
+  font-family: "Roboto Mono", monospace;
+  font-size: 19px;
+  color: #111;
+  margin: 20px 0;
+}
+.sub-line-second{
+  display: block;
+  font-family: "Roboto Mono", monospace;
+  font-size: 14px;
+  letter-spacing: 20px;
+  color: #111;
+  margin: 20px 0;
+}
+
+.contact-form {
+  max-width: 700px;
+  margin: 0 auto;
+  text-align: left;
+}
+
+.form-group {
+  margin-bottom: 40px;
+}
+
+.form-group label {
+  display: block;
+  font-size: 14px;
+  letter-spacing: 1px;
+  color: #111;
+  margin-bottom: 5px;
+}
+
+.form-group input,
+.form-group textarea {
+  width: 100%;
+  border: none;
+  border-bottom: 1px solid #111;
+  background: transparent;
+  font-size: 16px;
+  padding: 8px 0;
+  outline: none;
+  color: #111;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+  border-bottom: 2px solid #000;
+}

@@ -1,0 +1,193 @@
+.aboutMe {
+  display: flex;
+  flex-direction: column;
+   position: relative;
+
+  width: 100%;
+  background-color: #f7f7f7;
+  box-sizing: border-box;
+}
+
+.aboutMe-section {
+  width: 100%;
+  transition: filter 0.2s ease, transform 0.2s ease, border-radius 0.2s ease;
+}
+
+.aboutMe-first {
+  height: 100vh;
+  background-color: black;
+  position: relative;
+  top: 0;
+  margin: 0;
+  padding: 0;
+  text-transform: uppercase;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+.aboutMe-title-container {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+    margin: 30px 0;
+  overflow: hidden;
+}
+
+.aboutMe-title {
+  font-size: 10vw; 
+  font-weight: bold;
+  line-height: 1.1;
+    letter-spacing: -0.7vw;
+
+  text-align: center;
+  margin: 0;
+}
+
+.aboutMe-head {
+  width: 100%;
+  color: white;
+  font-weight: bold;
+  display: flex;
+  justify-content: space-between;
+  padding: 50px 50px 10px 50px;
+  z-index: 9999;
+}
+.aboutMe-head-left {
+  text-transform: uppercase;
+  font-size: 28px;
+  transform: var(--transform-second);
+  font-family: 500;
+}
+
+.aboutMe-head-right {
+    text-transform: uppercase;
+    font-size: 26px;
+    transform: var(--transform-second);
+    font-family: 500;
+}
+
+.aboutMe-para-container {
+  position: relative;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 0 1rem;
+  text-align: center;
+  min-height: 60vh;
+  background-color: black;
+}
+
+.aboutMe-para {
+  font-size: clamp(24px, 6vw, 50px);
+  color: white;
+  font-weight: 600;
+  text-align: center;
+}
+
+.aboutUs-highlight {
+  color: #a5a5a5;
+}
+
+.aboutMe-second {
+ position: relative;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  padding: 0 1rem;
+  color: white;
+  background-color: rgb(0, 0, 0);
+  z-index: 2; /* make sure it stacks above the first section */
+}
+.aboutMe-second-content {
+  display: flex;
+  flex-direction: column;
+ width: 50%;
+  text-align: left;
+  padding: 0 1rem;
+  color: white;
+  
+  z-index: 2; /* make sure it stacks above the first section */
+}
+
+.aboutMe-second-top {
+  display: flex;
+  flex-direction: column;
+  width: 300px;
+  align-items: center;
+  padding: 1rem;
+  margin: 10px 0;
+  transform: var(--transform-second);
+  font-family: var(--font-family-third);
+  letter-spacing: 3px;
+  color: white;
+}
+
+.aboutMe-second-greeting {
+  font-weight: 500;
+  overflow: hidden;
+}
+.aboutMe-second-name {
+  font-size: 16px;
+  transform: var(--transform-second);
+  color: white;
+    overflow: hidden;
+  font-weight: 500;
+  text-align: left;
+  margin-bottom: 1rem;
+  
+}
+
+.aboutMe-second-exp {
+  font-size: 14px;
+  transform: var(--transform-second);
+  color: var(--text-gray-color);
+  font-weight: 500;
+  text-align: left;
+  margin-bottom: 1rem;
+  font-family: var(--font-family-third);
+  letter-spacing: 2px;
+}
+
+.aboutMe-second-desc {
+  font-size: 16px;
+  transform: var(--transform-second);
+  color: var(--white);
+  text-align: center;
+  width:500px;
+  margin-top: 40px;
+  margin-bottom: 1rem;
+  font-family: var(--font-family-third);
+  letter-spacing: 2px;
+  font-weight: 400;
+  line-height: 22px;
+}
+
+.aboutMe-second-image-container {
+  width: 300px; 
+  height: 360px; 
+  position: relative;
+
+  overflow: hidden;
+}
+
+.aboutMe-second-image {
+  width: 300px; 
+  height: 360px; 
+  object-fit: cover;
+  display: block;
+}
+
+.overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 300px; 
+  height: 360px; 
+  background: black;
+  pointer-events: none;
+}
